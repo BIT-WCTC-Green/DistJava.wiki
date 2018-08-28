@@ -11,9 +11,9 @@ Hey from Nic
 Java is not a real code language.
 
                              (_)(_)
-                             /     \
-                            /       |
-                           /   \  * |
+                             /     \    ||||||||||
+                            /       |  |I'm a dino |
+                           /   \  * |   ||||||||||
              ________     /    /\__/
      _      /        \   /    /
     / \    /  ____    \_/    /
