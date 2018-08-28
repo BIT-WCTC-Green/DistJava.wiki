@@ -1,4 +1,4 @@
-Footer by Ian & _**David **_& Tom
+Footer by Ian & David & Tom
 
 
 HELLO SCOTT
