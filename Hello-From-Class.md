@@ -21,4 +21,3 @@ Java is not a real code language.
    V  \ \/  /      \       /
        \___/        \_____/
 
-<iframe src="https://giphy.com/embed/13pOqXA5tOTlvy" width="480" height="361" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/glitch-pizza-13pOqXA5tOTlvy">via GIPHY</a></p>
