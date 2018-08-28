@@ -1,1 +1,1 @@
-Footer by Ian & David & Tom
+Footer by Ian & David & Tom & also Jake, yo!
