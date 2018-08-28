@@ -1,1 +1,4 @@
-Footer by Ian & David & Tom & also Jake, yo!
+Footer by Ian & David & Tom
+
+
+HELLO SCOTT
