@@ -1,1 +1,1 @@
-Footer by Ian
+Footer by Ian & David
