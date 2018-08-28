@@ -9,3 +9,14 @@ ehh hello?
 Hey from Josh M
 Hey from Nic
 Java is not a real code language.
+
+                             (_)(_)
+                             /     \
+                            /       |
+                           /   \  * |
+             ________     /    /\__/
+     _      /        \   /    /
+    / \    /  ____    \_/    /
+   //\ \  /  /    \         /
+   V  \ \/  /      \       /
+       \___/        \_____/
