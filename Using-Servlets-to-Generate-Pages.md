@@ -31,11 +31,12 @@ Data can be sent on the same line as the URL
 `say=Hi&to=Mom`
 
 ## eb.xml and add servlet mapping
-
-`<servlet-mapping>     `
-`<servlet-name>FirstServlet</servlet-name>     `
-`<url-pattern>/first</url-pattern> `
-`</servlet-mapping>`
+```XML
+<servlet-mapping>      
+<servlet-name>FirstServlet</servlet-name>   
+<url-pattern>/first</url-pattern> 
+</servlet-mapping>
+```
 
 ## Implement doGet and doPost
 ```Java
