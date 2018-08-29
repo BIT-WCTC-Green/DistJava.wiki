@@ -127,8 +127,8 @@ public class Servlet extends HttpServlet {
 )
 ```
 
+# Servlets – Utilizing Request Arguments
 ```Java
-Servlets – Utilizing Request Arguments
 Get Parameter
  String user = request.getParameter("user");
  if(user == null)
