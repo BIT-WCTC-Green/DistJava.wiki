@@ -134,3 +134,65 @@ Get Parameter
  if(user == null)
     user = Servlet.DEFAULT_USER;
 ```
+
+## Servlets
+### Class Declaration (What is a Servlet?)
+```Java
+public class SimpleServlet extends HttpServlet   
+```
+
+### doGet vs. doPost
+```Java
+Request and Response Objects
+protected void doGet(HttpServletRequest request, 
+           HttpServletResponse response) throws   
+           ServletException, IOException {
+```
+ 
+## Response
+### HttpServletResponse
+### Referencing the HttpServletResponse Writer 
+```Java
+PrintWriter out = response.getWriter(); 
+String docType = "<!DOCTYPE html>\n";
+out.println(docType + "<html>\n);  
+```
+
+### Setting HttpServletResponse Content type
+```Java
+response.setContentType("text/html");
+```   
+
+## Request
+### HttpServletRequest request
+```
+http://site.com/simple?full_name=Bob&toppings=Olives&toppings=Anchovies&toppings=Mango
+``` 
+
+### Accessing HttpServletRequest parameters
+```Java
+String fullName = request.getParameter("full_name");
+```
+
+### Accessing multiple values from a parameter (Checkbox)
+```Java
+String[] paramValues = 
+     request.getParameterValues("toppings");
+```
+
+### List of HttpServletRequest parameter names
+```Java
+Enumeration paramNames = request.getParameterNames();
+```
+
+### Dealing with unknown parameter names
+```Java
+List of HttpServletRequest parameter names
+Enumeration paramNames = request.getParameterNames();
+```
+
+### Working through the parameter name list
+```Java
+while(paramNames.hasMoreElements()) {
+    String paramName = (String)paramNames.nextElement();
+```
